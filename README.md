@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/BMVC-2026%20%C2%B7%20To%20Appear-5B5BD6?style=for-the-badge" alt="BMVC 2026" />
+  <img src="https://img.shields.io/badge/BMVC-2026-5B5BD6?style=for-the-badge" alt="BMVC 2026" />
   <img src="https://img.shields.io/badge/Task-OOD%20Detection-00897B?style=for-the-badge" alt="OOD Detection" />
 </p>
 
@@ -12,6 +12,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00585.html">Paper &amp; Supplementary</a> ·
   <a href="#overview">Overview</a> ·
   <a href="#results">Results</a> ·
   <a href="#quickstart">Quickstart</a> ·
@@ -248,15 +249,15 @@ The teacher head is provided in `checkpoints/teacher_heads/`. The backbone requi
 
 ## Citation
 
-If you use TANGO in your research, please cite our **BMVC 2026** paper. The entry below is provisional until the final proceedings metadata becomes available.
+If you use TANGO in your research, please cite our paper published in the **37th British Machine Vision Conference (BMVC 2026)**. The paper and supplementary material are available on the [official proceedings page](https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00585.html).
 
 ```bibtex
 @inproceedings{park2026tango,
   title     = {TANGO: Logit-Normalized Distillation Preserves OOD Ability in Foundation Models and Reshapes Which Scores Work},
   author    = {Park, Yeongje and Lee, Eui Chul},
-  booktitle = {British Machine Vision Conference (BMVC)},
+  booktitle = {Proceedings of the 37th British Machine Vision Conference (BMVC)},
   year      = {2026},
-  note      = {To appear}
+  url       = {https://www.bmva.org/bmvc/2026/proceedings/papers/paper_00585.html}
 }
 ```
 
